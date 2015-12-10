@@ -29,8 +29,10 @@ Item {
 
 <h2>Future Work</h2>
 
-One of our future plans for this application is to use electron to convert it into a desktop app. This would make it even more convenient and useful to those who want to watch ebay items efficiently.
+These are the changes we have planned for the future:
 
-We also want to make options for how often the user gets updates. We would have options such as hourly, daily, weekly...
+* Use electron to convert it into a desktop app. This would make it even more convenient and useful to those who want to watch ebay items efficiently.
+
+* Make options for how often the user gets updates. We would have options such as hourly, daily, weekly...
 
  
