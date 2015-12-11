@@ -31,58 +31,57 @@ Our database is fairly simple. We used mongoose for managing our mongodb. We hav
 <br />
 The breakdown of this document is as follows: <br /><br />
 
-var ConditionSchema = new mongoose.Schema({<br />
+var ConditionSchema = new mongoose.Schema({<br />&nbsp;&nbsp;&nbsp;&nbsp;
     Value: Number<br />
 });<br /><br />
 
 
 var Item = mongoose.Schema(<br />
-    { <br />
-        SearchWord: String, <br />
-        MinPrice: Number, <br />
-        MaxPrice: Number,<br />
-        Currency: {<br />
-            type: String,<br />
-            default: "USD"<br />
-        },<br />
-        Shipping: String,<br />
-        BestOfferOnly: {<br />
-            type: Boolean,<br />
-            default: false<br />
-        },<br />
-        CharityOnly: {<br />
-            type: Boolean,<br />
-            default: false<br />
-        },<br />
-        ExcludeAutoPay: {<br />
-            type: Boolean,<br />
-            default: false<br />
-        },<br />
-        ExpeditedShippingType: String,<br />
-        FeaturedOnly: {<br />
-            type: Boolean,<br />
-            default: false<br />
-        },<br />
-        FreeShippingOnly: {<br />
-            type: Boolean,<br />
-            default: false<br />
-        },<br />
-        GetItFastOnly: {<br />
-            type: Boolean,<br />
-            default: false<br />
-        },<br />
-        ListingType: "String",<br />
-        Listings: [{<br />
-            itemName: String,<br />
-            listingURL: String<br />
+    { <br />&nbsp;&nbsp;&nbsp;&nbsp;
+        SearchWord: String, <br />&nbsp;&nbsp;&nbsp;&nbsp;
+        MinPrice: Number, <br />&nbsp;&nbsp;&nbsp;&nbsp;
+        MaxPrice: Number,<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        Currency: {<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            type: String,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            default: "USD"<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        },<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        Shipping: String,<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        BestOfferOnly: {<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            type: Boolean,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            default: false<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        },<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        CharityOnly: {<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            type: Boolean,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            default: false<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        },<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        ExcludeAutoPay: {<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            type: Boolean,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            default: false<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        },<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        ExpeditedShippingType: String,<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        FeaturedOnly: {<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            type: Boolean,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            default: false<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        },<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        FreeShippingOnly: {<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            type: Boolean,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            default: false<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        },<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        GetItFastOnly: {<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            type: Boolean,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            default: false<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        },<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        ListingType: "String",<br />&nbsp;&nbsp;&nbsp;&nbsp;
+        Listings: [{<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            itemName: String,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            listingURL: String<br />&nbsp;&nbsp;&nbsp;&nbsp;
         }]<br />
-    }<br />
-);<br />
+    });<br />
 <br /><br />
 
-var UserSchema = new mongoose.Schema({<br />
-    Username: String, <br />
-    Password: String, <br />
+var UserSchema = new mongoose.Schema({<br />&nbsp;&nbsp;&nbsp;&nbsp;
+    Username: String, <br />&nbsp;&nbsp;&nbsp;&nbsp;
+    Password: String, <br />&nbsp;&nbsp;&nbsp;&nbsp;
     Items: [Item]<br />
 });<br /><br />
 
