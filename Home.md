@@ -21,8 +21,12 @@ Features that we have been exploring and attempting to implement include:
 
 <h3>Screenshots</h3>
 
-![](https://drive.google.com/uc?id=0B3FRdfhZHdSCQmRzc21UUnB4Ync)
 ![](https://drive.google.com/uc?id=0B18HhdAN0PImUGpwa040SFhLTlU)
+![](https://drive.google.com/uc?id=0B18HhdAN0PImaXo1YWN2UGlPMVU)
+![](https://drive.google.com/uc?id=0B18HhdAN0PImbHV6Qmt0aUFSVDg)
+![](https://drive.google.com/uc?id=0B18HhdAN0PImMHZOVTRpaUtoaTA)
+![](https://drive.google.com/uc?id=0B18HhdAN0PIma1VkQUY2bk9kZjQ)
+
 
 The Items on the left side are your current searches and you can switch between them by clicking on the search you want to see. The auctions on the right are auctions that fit within your parameters. The names can be clicked to open the selected auction in a new page.
 
