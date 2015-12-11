@@ -10,6 +10,13 @@ eBay Tracker is a web application that allows users to track specified auction s
 <h3>Implementation</h3>
 
 Our application allows the user create an account with which their searches can be saved. After logging in, the user can create new searches that they can then visit at a later time. The saved searches appear on the left side of the user's dashboard. After clicking on one of the search items, the main section of the page is re-rendered with fresh results from an eBay search using the saved parameters. This rendering also happens after the user creates a new Search. The main section of the page populates with results using the given parameters to be searched. The user can also click on a link to the actual eBay listing. The user has the option of logging out and then logging back in as a different user. We have kept our search parameters fairly basic, with the intention of expanding filters as we continue to add features.
+Features that we have been exploring and attempting to implement include:
+
+* Adding additional search parameters
+
+* Editing a user's saved searches
+
+* Showing a user which items they haven't read since there last visit
 
 
 <h3>Screenshots</h3>
@@ -20,7 +27,7 @@ The Items on the left side are your current searches and you can switch between 
 
 <h2>Database Schema</h2>
 <<<<< update
-Our database is very simple. It is a mongo database and we use mongoose to control it. We have a User document which contain the data for all the clients who sign up.
+Our database is fairly simple. We used mongoose for managing our mongodb. We have a User document which contains the data for each individual that signs up.
 
 User {
     Username: String, 
