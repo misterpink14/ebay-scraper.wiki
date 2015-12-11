@@ -22,11 +22,29 @@ Features that we have been exploring and attempting to implement include:
 <h3>Screenshots</h3>
 
 ![](https://drive.google.com/uc?id=0B18HhdAN0PImUGpwa040SFhLTlU)
+<p>
+This is the login / launch page for our site. From here, a visitor can sign up, login, or view the about us page.
+</p>
 ![](https://drive.google.com/uc?id=0B18HhdAN0PImaXo1YWN2UGlPMVU)
+<p>
+When the user clicks the button to sign up, a popup window appears to allow them to create a new username and password.
+</p>
 ![](https://drive.google.com/uc?id=0B18HhdAN0PImbHV6Qmt0aUFSVDg)
+<p>
+The about us page contains images of each member of our group, as well as each member's name.
+</p>
 ![](https://drive.google.com/uc?id=0B18HhdAN0PImMHZOVTRpaUtoaTA)
+<p>
+When the user first logs in, they have some basic instructions for what to do next.
+</p>
+![](https://drive.google.com/uc?id=0B18HhdAN0PImVXZhbFgyT0hwclE)
+<p>
+After clicking the new search button, a popup appears with search parameters that the user can fill in to find eBay listings.
+</p>
 ![](https://drive.google.com/uc?id=0B18HhdAN0PIma1VkQUY2bk9kZjQ)
-
+<p>
+After creating a new search, the results appear where the instructions were previously.
+</p>
 
 The Items on the left side are your current searches and you can switch between them by clicking on the search you want to see. The auctions on the right are auctions that fit within your parameters. The names can be clicked to open the selected auction in a new page.
 
