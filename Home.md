@@ -26,15 +26,14 @@ Features that we have been exploring and attempting to implement include:
 The Items on the left side are your current searches and you can switch between them by clicking on the search you want to see. The auctions on the right are auctions that fit within your parameters. The names can be clicked to open the selected auction in a new page.
 
 <h2>Database Schema</h2>
-<<<<< update
+
 Our database is fairly simple. We used mongoose for managing our mongodb. We have a User document which contains the data for each individual that signs up.
 <br />
 The breakdown of this document is as follows: <br /><br />
 
-var ConditionSchema = new mongoose.Schema({<br />&nbsp;&nbsp;&nbsp;&nbsp;
-    Value: Number<br />
-});<br /><br />
-
+<p>
+Our Item schema contains the search paramaters and a list of Listings that have been visited. The only implemented parameters are MinPrice, MaxPrice, and SearchWord.
+</p>
 
 var Item = mongoose.Schema(<br />
     { <br />&nbsp;&nbsp;&nbsp;&nbsp;
@@ -79,6 +78,10 @@ var Item = mongoose.Schema(<br />
     });<br />
 <br /><br />
 
+<p>
+The User schema defines our User model. It contains a Username, Password, and a List of items.
+</p>
+
 var UserSchema = new mongoose.Schema({<br />&nbsp;&nbsp;&nbsp;&nbsp;
     Username: String, <br />&nbsp;&nbsp;&nbsp;&nbsp;
     Password: String, <br />&nbsp;&nbsp;&nbsp;&nbsp;
@@ -91,7 +94,7 @@ These are the changes we have planned for the future:
 
 * Add more parameters for the user's to search with
 
-* Use electron to convert it into a desktop app. This would make it even more convenient and useful to those who want to watch ebay items efficiently.
+* Use electron to convert it into a desktop app. This would make it even more convenient and useful to those who want to watch eBay items efficiently.
 
 * Make options for sending updates to the user. We would have options such as hourly, daily, weekly, etc.
 
