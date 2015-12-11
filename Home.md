@@ -28,21 +28,63 @@ The Items on the left side are your current searches and you can switch between 
 <h2>Database Schema</h2>
 <<<<< update
 Our database is fairly simple. We used mongoose for managing our mongodb. We have a User document which contains the data for each individual that signs up.
+<br />
+The breakdown of this document is as follows: <br /><br />
 
-User {
-    Username: String, 
-    Password: String, 
-    Items: [Item]
-}
+var ConditionSchema = new mongoose.Schema({<br />
+    Value: Number<br />
+});<br /><br />
 
-The Item document contains the data for a search the user currently has saved.
 
-Item {
-     SearchWord: String, 
-     MinPrice: Number, 
-     MaxPrice: Number,
-     Listings: [Listing]
-}
+var Item = mongoose.Schema(<br />
+    { <br />
+        SearchWord: String, <br />
+        MinPrice: Number, <br />
+        MaxPrice: Number,<br />
+        Currency: {<br />
+            type: String,<br />
+            default: "USD"<br />
+        },<br />
+        Shipping: String,<br />
+        BestOfferOnly: {<br />
+            type: Boolean,<br />
+            default: false<br />
+        },<br />
+        CharityOnly: {<br />
+            type: Boolean,<br />
+            default: false<br />
+        },<br />
+        ExcludeAutoPay: {<br />
+            type: Boolean,<br />
+            default: false<br />
+        },<br />
+        ExpeditedShippingType: String,<br />
+        FeaturedOnly: {<br />
+            type: Boolean,<br />
+            default: false<br />
+        },<br />
+        FreeShippingOnly: {<br />
+            type: Boolean,<br />
+            default: false<br />
+        },<br />
+        GetItFastOnly: {<br />
+            type: Boolean,<br />
+            default: false<br />
+        },<br />
+        ListingType: "String",<br />
+        Listings: [{<br />
+            itemName: String,<br />
+            listingURL: String<br />
+        }]<br />
+    }<br />
+);<br />
+<br /><br />
+
+var UserSchema = new mongoose.Schema({<br />
+    Username: String, <br />
+    Password: String, <br />
+    Items: [Item]<br />
+});<br /><br />
 
 <h2>Future Work</h2>
 
