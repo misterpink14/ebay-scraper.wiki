@@ -1,8 +1,8 @@
-<h1 style="text-align:center">Ebay Sentinel</h1>
+<h1 style="text-align:center">eBay Tracker</h1>
 
 <h2>Description</h2>
 
-Ebay Sentinel is an application that allows users to track specified items over a long period of time. It takes parameters from users to make an ebay search, then keeps the users updated as to what is available within those parameters. Thus far, our parameters include price range, INCLUDE MORE PARAMS HERE!!! This allows the user to see the items he/she wants without having to constantly visit ebay and type in the same search over and over.
+eBay Tracker is an application that allows users to track specified items over a long period of time. It takes parameters from users to make an ebay search, then keeps the users updated as to what is available within those parameters. Thus far, our parameters include only price range. This allows the user to see the items he/she wants without having to constantly visit ebay and type in the same search over and over.
 
 ![](https://drive.google.com/uc?id=0B3FRdfhZHdSCQmRzc21UUnB4Ync)
 
@@ -30,6 +30,8 @@ Item {
 <h2>Future Work</h2>
 
 These are the changes we have planned for the future:
+
+* Add more parameters to limit the auctions returned by.
 
 * Use electron to convert it into a desktop app. This would make it even more convenient and useful to those who want to watch ebay items efficiently.
 
